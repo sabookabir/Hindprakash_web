@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hindprakash | Advanced Chemical Manufacturing</title>
+    <!-- Fonts: Outfit (Headings) and Inter (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased selection:bg-[#E51E25] selection:text-white">
+    
+    <!-- Navigation (Glassmorphism) -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <!-- Brand / Logo Recreation -->
+                <div class="flex-shrink-0 flex items-center relative">
+                    <a href="index.html" class="flex flex-col relative top-1">
+                        <!-- Abstract Arch representing the logo's red curve -->
+                        <svg class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-24 h-6 text-[#E51E25]" viewBox="0 0 100 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 20 C 30 0, 70 0, 90 20" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                        <div class="font-heading font-black tracking-tight text-3xl">
+                            <span class="text-white italic mr-0.5">Hind</span><span class="text-white">Prakash</span>
+                        </div>
+                        <div class="text-[#E51E25] italic font-serif text-[0.65rem] tracking-wider text-center mt-0.5">
+                            Trusted Services Since : 1942
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="nav-link active text-sm font-semibold uppercase tracking-wider">Home</a>
+                    <a href="about.html" class="nav-link text-sm font-semibold uppercase tracking-wider">Corporate</a>
+                    <a href="products.html" class="nav-link text-sm font-semibold uppercase tracking-wider">Portfolio</a>
+                    <a href="industries.html" class="nav-link text-sm font-semibold uppercase tracking-wider">Industries</a>
+                    <a href="contact.html" class="btn-pro text-sm ml-4">Contact Us</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-white hover:text-[#E51E25] focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-panel border-t-0 pb-4">
+            <div class="px-4 pt-2 pb-3 space-y-2 sm:px-3">
+                <a href="index.html" class="block text-white font-semibold py-2">Home</a>
+                <a href="about.html" class="block text-slate-400 hover:text-white font-medium py-2">Corporate</a>
+                <a href="products.html" class="block text-slate-400 hover:text-white font-medium py-2">Portfolio</a>
+                <a href="industries.html" class="block text-slate-400 hover:text-white font-medium py-2">Industries</a>
+                <a href="contact.html" class="block text-[#E51E25] font-bold py-2 mt-2">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative min-h-[90vh] flex items-center pt-24 overflow-hidden">
+        <!-- Abstract Background Elements -->
+        <div class="absolute top-1/4 right-0 w-[50vw] h-[50vw] bg-[#E51E25] rounded-full mix-blend-screen filter blur-[150px] opacity-10"></div>
+        <div class="absolute bottom-0 left-0 w-[40vw] h-[40vw] bg-blue-600 rounded-full mix-blend-screen filter blur-[150px] opacity-10"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in-up">
+                    <div class="inline-block px-4 py-1.5 rounded-full border border-[rgba(229,30,37,0.3)] bg-[rgba(229,30,37,0.1)] text-[#E51E25] font-semibold text-xs tracking-widest uppercase mb-6 shadow-[0_0_15px_rgba(229,30,37,0.1)]">
+                        Establishing Standards Since 1942
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-heading font-black leading-tight mb-6">
+                        Industrial <br>
+                        <span class="text-gradient-red">Chemical Synthesis</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-400 mb-10 leading-relaxed font-light max-w-xl">
+                        Uncompromising quality in dyes, specialized intermediates, and industrial resins. We bridge raw chemical potential with high-performance manufacturing requirements.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-5">
+                        <a href="#portfolio" class="btn-pro text-center">Explore Portfolio</a>
+                        <a href="#visualizer" class="btn-outline-pro text-center flex items-center justify-center group">
+                            System Overview 
+                            <svg class="w-5 h-5 ml-2 transform group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hidden lg:block relative fade-in-up delay-200">
+                    <!-- Tech/Industrial Decorative Graphic -->
+                    <div class="relative w-full aspect-square border border-[rgba(255,255,255,0.05)] rounded-2xl overflow-hidden glass-panel p-2">
+                        <img src="assets/hero_bg.png" alt="Chemical Plant Tech" class="w-full h-full object-cover rounded-xl filter contrast-125 brightness-75">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-[#07090F] via-transparent to-[rgba(229,30,37,0.2)] mix-blend-overlay"></div>
+                        
+                        <!-- HUD Elements -->
+                        <div class="absolute top-6 left-6 flex space-x-2">
+                            <div class="w-2 h-2 rounded-full bg-[#E51E25] animate-pulse"></div>
+                            <div class="text-[0.65rem] text-[#E51E25] font-mono uppercase tracking-wider">System Active</div>
+                        </div>
+                        <div class="absolute bottom-6 right-6 text-right">
+                            <div class="text-2xl font-heading font-bold text-white">99.8%</div>
+                            <div class="text-[0.65rem] text-slate-400 font-mono uppercase tracking-wider">Purity Index</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Data Visualizer Segment (NEW FEATURE) -->
+    <section id="visualizer" class="py-24 relative z-10 bg-[#0A0C13] border-y border-[rgba(255,255,255,0.03)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Chemical Integration <span class="text-[#E51E25]">Architecture</span></h2>
+                <p class="text-slate-400 max-w-2xl mx-auto text-lg font-light">Interactive visualization configuring how our base compounds integrate directly into final industrial applications.</p>
+            </div>
+            
+            <div class="w-full overflow-x-auto overflow-y-hidden pt-4 pb-12">
+                <div class="visualizer-container fade-in-up delay-100 flex items-center justify-center min-w-[800px] relative mx-auto">
+                    <div class="visualizer-grid"></div>
+                    
+                    <!-- Interactive Nodes -->
+                    <!-- Base -->
+                    <div class="v-node" style="top: 20%; left: 10%;" onmouseover="showInfo('raw')">Raw Intermediates</div>
+                    <div class="v-node" style="top: 50%; left: 10%;" onmouseover="showInfo('solvents')">Chemical Solvents</div>
+                    <div class="v-node" style="top: 80%; left: 10%;" onmouseover="showInfo('resins')">Base Resins</div>
+                    
+                    <!-- Processing -->
+                    <div class="v-node border-white text-slate-300" style="top: 50%; left: 40%;">Synthesis Core</div>
+                    
+                    <!-- Output Applications -->
+                    <div class="v-node" style="top: 20%; left: 75%;" onmouseover="showInfo('textile')">Textile Dyestuffs</div>
+                    <div class="v-node" style="top: 50%; left: 75%;" onmouseover="showInfo('paint')">Paint & Coatings</div>
+                    <div class="v-node" style="top: 80%; left: 75%;" onmouseover="showInfo('pvc')">PVC Applications</div>
+
+                    <!-- SVG Lines connecting them -->
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none" style="z-index: 5;">
+                        <!-- Raw to Synth -->
+                        <path d="M 25% 25% L 40% 50%" stroke="rgba(229,30,37,0.3)" stroke-width="2" fill="none" class="animate-pulse" />
+                        <path d="M 25% 50% L 40% 50%" stroke="rgba(229,30,37,0.5)" stroke-width="2" fill="none" />
+                        <path d="M 25% 80% L 40% 50%" stroke="rgba(229,30,37,0.3)" stroke-width="2" fill="none" class="animate-pulse" />
+                        
+                        <!-- Synth to Output -->
+                        <path d="M 52% 50% L 75% 25%" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="none" stroke-dasharray="4 4" />
+                        <path d="M 52% 50% L 75% 50%" stroke="rgba(229,30,37,0.6)" stroke-width="2" fill="none" />
+                        <path d="M 52% 50% L 75% 80%" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+                    </svg>
+
+                    <!-- Info Display Panel in Visualizer -->
+                    <div id="vis-info" class="absolute bottom-6 left-1/2 transform -translate-x-1/2 bg-[rgba(10,12,19,0.95)] border border-[#E51E25] p-4 rounded-lg w-3/4 max-w-lg text-center shadow-[0_0_30px_rgba(229,30,37,0.15)] transition-opacity duration-300 z-20">
+                        <h4 id="vis-title" class="font-heading font-bold text-white text-lg mb-1">Interactive Infrastructure</h4>
+                        <p id="vis-desc" class="text-sm text-slate-400">Hover over the synthesis nodes above to understand the industrial workflow and product pipeline.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-sm text-slate-500 font-mono">* Schematic representation of Hindprakash synthesis protocols</div>
+        </div>
+    </section>
+
+    <!-- Massive Product Portfolio Grid -->
+    <section id="portfolio" class="py-24 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 fade-in-up">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-4">Complete <span class="text-[#E51E25]">Product Matrix</span></h2>
+                    <p class="text-slate-400 max-w-2xl text-lg font-light">Comprehensive range of chemicals designed for high-endurance industrial demands.</p>
+                </div>
+                <a href="products.html" class="hidden md:inline-flex text-white font-semibold hover:text-[#E51E25] transition-colors items-center uppercase tracking-wider text-sm mt-4 md:mt-0">
+                    View Full Catalog
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+
+            <!-- Highly dense CSS Grid for 12 Products -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Data populated from user requirements -->
+                
+                <div class="pro-card p-6 fade-in-up">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Acetic Acid Glacial</h3>
+                    <p class="text-slate-400 text-sm">High-purity organic baseline for synthesis and industrial solvent applications.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-75">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Adhesive</h3>
+                    <p class="text-slate-400 text-sm">Industrial-grade bonding agents formulated for extreme structural integrity.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-150">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Calcium Carbonate Powder</h3>
+                    <p class="text-slate-400 text-sm">Refined mineral additive for plastics, coatings, and paper manufacturing.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-200">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Chemicals & Solvents</h3>
+                    <p class="text-slate-400 text-sm">Vast matrix of reactive and non-reactive solvents for extraction and processing.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Chemicals & Auxiliaries</h3>
+                    <p class="text-slate-400 text-sm">Strategic process additives enhancing operational efficiency across multiple sectors.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-75 border-l-2 border-l-[#E51E25]">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Dyestuffs</h3>
+                    <p class="text-slate-400 text-sm">Premium colorants offering extreme fastness for textile and paper industries.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-150">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Dyes Intermediates</h3>
+                    <p class="text-slate-400 text-sm">Crucial structural precursors engineered for advanced dye synthesis.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-200">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Paint & Coating Solutions</h3>
+                    <p class="text-slate-400 text-sm">High-grade dispersants and binders ensuring maximum durability and visual appeal.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">PVC Resin</h3>
+                    <p class="text-slate-400 text-sm">Versatile base polymers manufactured for rigid and flexible plastic extrusion.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-75 border-b-2 border-b-[#E51E25]">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Pigments</h3>
+                    <p class="text-slate-400 text-sm">Inorganic and organic dry colorants providing absolute opacity and brilliance.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-150">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Resins</h3>
+                    <p class="text-slate-400 text-sm">Thermosetting and thermoplastic compounds forming the backbone of advanced composites.</p>
+                </div>
+
+                <div class="pro-card p-6 fade-in-up delay-200">
+                    <div class="pro-icon-container"><svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg></div>
+                    <h3 class="text-white font-heading font-bold text-lg mb-2">Food Colour</h3>
+                    <p class="text-slate-400 text-sm">Regulatory-compliant synthetic edible dyes guaranteeing uniform hue and safety.</p>
+                </div>
+
+            </div>
+            
+            <div class="mt-8 text-center md:hidden">
+                <a href="products.html" class="inline-flex text-white font-semibold hover:text-[#E51E25] transition-colors items-center text-sm uppercase tracking-wider">
+                    View Full Catalog
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Institutional Footer -->
+    <footer class="glass-panel border-x-0 border-b-0 border-t border-[rgba(255,255,255,0.05)] pt-16 pb-8 relative z-10 overflow-hidden">
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-[#E51E25] blur-[150px] opacity-5"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-1">
+                    <div class="font-heading font-black tracking-tight text-3xl mb-4">
+                        <span class="text-white italic mr-0.5">Hind</span><span class="text-white">Prakash</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6 font-light">
+                        Trusted Services Since 1942. Delivering uncompromised clinical quality in industrial-scale chemical manufacturing.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4 font-heading tracking-widest uppercase text-xs text-white pb-2 border-b border-[rgba(255,255,255,0.1)]">Navigation</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="index.html" class="hover:text-[#E51E25] transition-colors">Home Dashboard</a></li>
+                        <li><a href="about.html" class="hover:text-[#E51E25] transition-colors">Corporate Profile</a></li>
+                        <li><a href="products.html" class="hover:text-[#E51E25] transition-colors">Product Matrix</a></li>
+                        <li><a href="industries.html" class="hover:text-[#E51E25] transition-colors">Industry Applications</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4 font-heading tracking-widest uppercase text-xs text-white pb-2 border-b border-[rgba(255,255,255,0.1)]">Core Divisions</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><span class="hover:text-white transition-colors cursor-pointer">Dyestuffs & Intermediates</span></li>
+                        <li><span class="hover:text-white transition-colors cursor-pointer">Pigments & Food Colours</span></li>
+                        <li><span class="hover:text-white transition-colors cursor-pointer">Resins & Adhesives</span></li>
+                        <li><span class="hover:text-white transition-colors cursor-pointer">Solvents & Auxiliaries</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4 font-heading tracking-widest uppercase text-xs text-white pb-2 border-b border-[rgba(255,255,255,0.1)]">Headquarters</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start">
+                            <span class="text-[#E51E25] mr-2">⯈</span>
+                            <span>101, ‘Hindprakash House’<br>Phase – 1, GIDC, Vatva<br>Ahmedabad – 382445, INDIA.</span>
+                        </li>
+                        <li class="flex items-center mt-2">
+                            <span class="text-[#E51E25] mr-2">⯈</span>
+                            <a href="mailto:info@hindprakash.com" class="hover:text-white transition-colors">info@hindprakash.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-[rgba(255,255,255,0.05)] text-center text-xs text-slate-500 font-mono tracking-widest">
+                &copy; 2026 HINDPRAKASH SYSTEM ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Interactive Visualizer Logic
+        const infoData = {
+            'raw': { title: 'Raw Intermediates Integration', desc: 'Base chemical inputs sourced and purified for primary reactions.' },
+            'solvents': { title: 'Solvent Extraction', desc: 'High-grade solvents utilized in complex liquid-liquid extractions.' },
+            'resins': { title: 'Base Resin Formulation', desc: 'Establishment of monomer structures for downstream polymerization.' },
+            'textile': { title: 'Textile Dyestuffs Pipeline', desc: 'Delivery of high-exhaustion reactive dyes direct to fabric mills.' },
+            'paint': { title: 'Coatings Matrices', desc: 'Pigments and resin binders mapped for industrial paint synthesis.' },
+            'pvc': { title: 'PVC Resin App', desc: 'Outputting rigid/flexible PVC compounds for structural plastics.' }
+        };
+
+        function showInfo(id) {
+            const display = document.getElementById('vis-info');
+            const title = document.getElementById('vis-title');
+            const desc = document.getElementById('vis-desc');
+            
+            if(infoData[id]) {
+                title.innerText = infoData[id].title;
+                desc.innerText = infoData[id].desc;
+                display.style.boxShadow = "0 0 40px rgba(229,30,37,0.4)";
+                setTimeout(() => {
+                    display.style.boxShadow = "0 0 30px rgba(229,30,37,0.15)";
+                }, 400);
+            }
+        }
+    </script>
+</body>
+</html>

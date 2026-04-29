@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&display=swap');
+
+/* High-End Enterprise / Pro Aesthetics */
+
+:root {
+    --bg-main: #07090F;
+    --bg-secondary: #0F131F;
+    --bg-card: rgba(20, 24, 39, 0.6);
+    --border-color: rgba(255, 255, 255, 0.08);
+    
+    /* Logo inspired colors */
+    --brand-red: #E51E25;
+    --brand-red-glow: rgba(229, 30, 37, 0.4);
+    --text-main: #F8FAFC;
+    --text-muted: #94A3B8;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+body {
+    background-color: var(--bg-main);
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(229, 30, 37, 0.04), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(255, 255, 255, 0.02), transparent 25%);
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* Typography Enhancements */
+.text-gradient {
+    background: linear-gradient(135deg, #FFFFFF 0%, #A0AEC0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-red {
+    background: linear-gradient(135deg, #FF6B6B 0%, var(--brand-red) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism & UI Components */
+.glass-panel {
+    background: var(--bg-card);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+.glass-nav {
+    background: rgba(7, 9, 15, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Buttons */
+.btn-pro {
+    background: var(--brand-red);
+    color: white;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px var(--brand-red-glow);
+    border: 1px solid #FF4D4D;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-pro::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 0; height: 100%;
+    background: #B31219;
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
+.btn-pro:hover::before {
+    width: 100%;
+}
+
+.btn-pro:hover {
+    box-shadow: 0 0 25px var(--brand-red-glow);
+    transform: translateY(-2px);
+}
+
+.btn-outline-pro {
+    background: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 0.75rem 2rem;
+    border-radius: 4px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-pro:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Animations */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Product Cards */
+.pro-card {
+    background: linear-gradient(180deg, rgba(20, 24, 39, 0.8) 0%, rgba(10, 12, 19, 0.9) 100%);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 8px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.pro-card::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--brand-red), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.pro-card:hover::after {
+    opacity: 1;
+}
+
+.pro-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(229, 30, 37, 0.3);
+    box-shadow: 0 20px 40px -10px rgba(0,0,0,0.5), 0 0 20px rgba(229, 30, 37, 0.1);
+}
+
+.pro-icon-container {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    background: rgba(229, 30, 37, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--brand-red);
+    border: 1px solid rgba(229, 30, 37, 0.2);
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.pro-card:hover .pro-icon-container {
+    background: var(--brand-red);
+    color: white;
+    box-shadow: 0 0 15px var(--brand-red-glow);
+}
+
+/* Visualizer Specific Styles */
+.visualizer-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #040508;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    box-shadow: inset 0 0 50px rgba(0,0,0,1);
+}
+
+.visualizer-grid {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 30px 30px;
+    perspective: 1000px;
+}
+
+.v-node {
+    position: absolute;
+    width: auto;
+    padding: 0.5rem 1rem;
+    background: rgba(20, 24, 39, 0.9);
+    border: 1px solid var(--brand-red);
+    color: white;
+    border-radius: 4px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 0 15px rgba(229, 30, 37, 0.2);
+    z-index: 10;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.v-node:hover {
+    transform: scale(1.05);
+    background: var(--brand-red);
+    box-shadow: 0 0 25px rgba(229, 30, 37, 0.5);
+}
+
+.v-line {
+    position: absolute;
+    height: 2px;
+    background: linear-gradient(90deg, var(--brand-red), transparent);
+    transform-origin: 0% 50%;
+    opacity: 0.5;
+    z-index: 5;
+    animation: flow 2s linear infinite;
+}
+
+@keyframes flow {
+    0% { background-position: 0% 0; }
+    100% { background-position: 100% 0; }
+}
+
+.nav-link {
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+.nav-link:hover, .nav-link.active {
+    color: white;
+}
+.nav-link::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: var(--brand-red);
+    transition: width 0.3s ease;
+    margin-top: 4px;
+}
+.nav-link:hover::after, .nav-link.active::after {
+    width: 100%;
+}
+
+/* Custom Scrollbar for a pro feel */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+    background: #1F2937;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--brand-red);
+}

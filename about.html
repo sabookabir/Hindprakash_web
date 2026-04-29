@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Profile | Hindprakash</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased selection:bg-[#E51E25] selection:text-white">
+    
+    <!-- Navigation (Glassmorphism) -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-[rgba(255,255,255,0.05)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center relative">
+                    <a href="index.html" class="flex flex-col relative top-1">
+                        <svg class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-24 h-6 text-[#E51E25]" viewBox="0 0 100 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 20 C 30 0, 70 0, 90 20" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                        <div class="font-heading font-black tracking-tight text-3xl">
+                            <span class="text-white italic mr-0.5">Hind</span><span class="text-white">Prakash</span>
+                        </div>
+                        <div class="text-[#E51E25] italic font-serif text-[0.65rem] tracking-wider text-center mt-0.5">
+                            Trusted Services Since : 1942
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="nav-link text-sm font-semibold uppercase tracking-wider">Home</a>
+                    <a href="about.html" class="nav-link active text-sm font-semibold uppercase tracking-wider">Corporate</a>
+                    <a href="products.html" class="nav-link text-sm font-semibold uppercase tracking-wider">Portfolio</a>
+                    <a href="industries.html" class="nav-link text-sm font-semibold uppercase tracking-wider">Industries</a>
+                    <a href="contact.html" class="btn-pro text-sm ml-4">Contact Us</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-white hover:text-[#E51E25] focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-panel border-t-0 pb-4">
+            <div class="px-4 pt-2 pb-3 space-y-2 sm:px-3">
+                <a href="index.html" class="block text-slate-400 hover:text-white font-medium py-2">Home</a>
+                <a href="about.html" class="block text-white font-semibold py-2">Corporate</a>
+                <a href="products.html" class="block text-slate-400 hover:text-white font-medium py-2">Portfolio</a>
+                <a href="industries.html" class="block text-slate-400 hover:text-white font-medium py-2">Industries</a>
+                <a href="contact.html" class="block text-[#E51E25] font-bold py-2 mt-2">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="relative pt-40 pb-20 overflow-hidden border-b border-[rgba(255,255,255,0.05)] bg-[#0A0C13]">
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 30px 30px;"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 fade-in-up">
+            <div class="inline-block px-4 py-1.5 rounded-full border border-[rgba(229,30,37,0.3)] bg-[rgba(229,30,37,0.1)] text-[#E51E25] font-semibold text-xs tracking-widest uppercase mb-4 shadow-[0_0_15px_rgba(229,30,37,0.1)]">
+                Our Heritage
+            </div>
+            <h1 class="text-5xl md:text-6xl font-heading font-black text-white mb-6">Corporate <span class="text-gradient-red">Profile</span></h1>
+            <p class="text-slate-400 max-w-2xl mx-auto text-lg font-light leading-relaxed">Formed in 1942, we are an institution of precision chemistry, supplying fundamental capabilities to the world's most demanding enterprises.</p>
+        </div>
+    </div>
+
+    <!-- Background Section -->
+    <section class="py-24 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-up glass-panel p-2 rounded-2xl">
+                    <img src="assets/hero_bg.png" alt="Company Plant" class="rounded-xl shadow-2xl w-full object-cover filter contrast-125 brightness-75">
+                </div>
+                <div class="fade-in-up">
+                    <h2 class="text-4xl font-heading font-bold text-white mb-6">Institutional <span class="text-[#E51E25]">Evolution</span></h2>
+                    <div class="space-y-6 text-slate-400 leading-relaxed font-light">
+                        <p>Established with a vision to provide robust chemical solutions, Hindprakash Chemicals Pvt. Ltd. has grown from a domestic chemical trading house in the 1940s into a comprehensive manufacturing entity. Over the decades, we have evolved in tandem with the dynamic global chemical landscape, constantly upgrading our technological infrastructure.</p>
+                        <p class="border-l-2 border-[#E51E25] pl-4 text-slate-300">Our journey is marked by an unwavering commitment to quality and process consistency. Today, we stand as a prominent partner for diverse industrial sectors globally, exporting standardized and custom chemical formulations that meet stringent international regulatory paradigms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Glass Cards -->
+    <section class="py-24 bg-[#0A0C13] border-y border-[rgba(255,255,255,0.03)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="glass-panel p-12 rounded-xl fade-in-up hover:border-[rgba(229,30,37,0.5)] transition-all group">
+                    <div class="w-16 h-16 bg-[rgba(229,30,37,0.1)] text-[#E51E25] rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#E51E25] group-hover:text-white transition-all">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2v16z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-heading font-bold text-white mb-6">Core Mission</h3>
+                    <p class="text-slate-400 leading-relaxed font-light">To manufacture and deliver high-grade chemical products that enhance our customers' operational efficiency and end-product quality, while adhering to the highest standards of environmental safety, corporate integrity, and continuous technological advancement.</p>
+                </div>
+                
+                <div class="glass-panel p-12 rounded-xl fade-in-up delay-100 hover:border-[rgba(229,30,37,0.5)] transition-all group">
+                    <div class="w-16 h-16 bg-[rgba(229,30,37,0.1)] text-[#E51E25] rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#E51E25] group-hover:text-white transition-all">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-heading font-bold text-white mb-6">Future Vision</h3>
+                    <p class="text-slate-400 leading-relaxed font-light">To be globally recognized as the most reliable and innovative chemical manufacturing partner, driving sustainable industrial growth and establishing benchmarks for quality and ethical practices within the specialty chemical sector.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Institutional Footer -->
+    <footer class="glass-panel border-x-0 border-b-0 border-t border-[rgba(255,255,255,0.05)] pt-16 pb-8 relative mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center text-xs text-slate-500 font-mono tracking-widest">
+                &copy; 2026 HINDPRAKASH SYSTEM ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
